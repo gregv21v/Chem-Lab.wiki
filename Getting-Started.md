@@ -1,0 +1,2 @@
+In order to get started playing chemistry lab, you first need to click the starting pump. This pump will produce a variety of fluids when you click it.
+If the fluids are denser than the air in your lab, they will float. They will sink if they are less dense than air in your lab. You can capture the denser fluids in your sell tank. 
